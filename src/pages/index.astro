@@ -1,7 +1,7 @@
 ---
 // The whole book on one page. No data-pagefind-body: search results should lead to
 // the individual chapter pages rather than here.
-import { render } from "astro:content";
+import { getEntry, render } from "astro:content";
 import siteConfig from '@/site.config';
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import SEO from "@/components/SEO.astro";
@@ -27,6 +27,8 @@ const rendered = new Map(
 		allChapters.map(async (chapter) => [chapter.id, (await render(chapter)).Content] as const),
 	),
 );
+const notesPage = await getEntry("pages", "notes");
+const NotesContent = notesPage && (await render(notesPage)).Content;
 const structuredData = generateWebsiteSchema();
 ---
 <BaseLayout schema={structuredData}>
@@ -61,6 +63,16 @@ const structuredData = generateWebsiteSchema();
 			})}
 		</section>
 	))}
+	{NotesContent && (
+		<section id="notes" aria-label="Notes" class="chapter-entry py-10 relative">
+			<h2 class="text-2xl leading-tight font-medium mb-2">
+				<a href="#notes" class="link-hover">{notesPage.data.title}</a>
+			</h2>
+			<div class="app-prose post-content">
+				<NotesContent />
+			</div>
+		</section>
+	)}
 	<Fragment slot="footer">
     <Footer />
   </Fragment>

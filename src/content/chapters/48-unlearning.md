@@ -19,3 +19,9 @@ is fit to run things.
 > > be undiplomatic.
 > > No diplomat
 > > is fit to run things.
+
+<aside class="chapter-notes" aria-label="Notes on this chapter">
+
+_Shi_ (my “fuss,” Carus’s “diplomacy”) is translated by Lafargue as “work,” by Lau as “meddling,” by Waley and Feng-English as “interference,” by Henricks as “concern,” by Gibbs-Cheng as “act for gain.”
+
+</aside>

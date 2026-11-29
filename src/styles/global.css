@@ -291,3 +291,34 @@ html {
     }
   }
 }
+
+/* ── Chapter notes ──────────────────────────────────
+ * Le Guin's notes on a chapter sit in an <aside class="chapter-notes"> at the end
+ * of its markdown, shown below the poem and its commentary.
+ */
+@layer components {
+  .app-prose .chapter-notes {
+    @apply mt-8 border-t border-border pt-3 text-sm text-muted-foreground;
+
+    &::before {
+      content: "Notes";
+      @apply block font-ui text-xs uppercase tracking-[0.14em] mb-2;
+    }
+
+    p {
+      @apply mt-3 text-muted-foreground leading-relaxed;
+    }
+
+    > :first-child {
+      @apply mt-0;
+    }
+
+    ul {
+      @apply my-3 pl-4;
+    }
+
+    li {
+      @apply my-1 text-muted-foreground;
+    }
+  }
+}

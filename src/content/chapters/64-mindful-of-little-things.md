@@ -34,3 +34,11 @@ learn not to be learned,
 turn back to what people overlooked.
 They go along with things as they are,
 But do't presume to act.
+
+<aside class="chapter-notes" aria-label="Notes on this chapter">
+
+I think the advice about being careful at the end of an undertaking was added, perhaps to balance the advice that the right time to act is before the beginning. It confuses the argument a bit, and I put it in parentheses.
+
+The line I give as “turn back to what people overlooked” is rendered by Lafargue as “turns back to the place all others have gone on from”; Feng-English, “brings men back to what they have lost”; Henricks, “returns to what the masses have passed by”; Waley, “turning all men back to the things they have left behind.” Each version brings out a different color in the line, like different lights on an opal.
+
+</aside>

@@ -29,3 +29,11 @@ A multiplicity of riches
 is poverty.
 Jade is praised as precious,
 but its strength is being stone.
+
+<aside class="chapter-notes" aria-label="Notes on this chapter">
+
+_Yi_, “one, the one, unity, singleness, integrity,” is here translated as “whole, wholeness.”
+
+Waley explains the last two verses as comments on the first three, but their relevance is pretty tenuous. The last verse is very difficult and the translations are various and ingenious. Henricks reads the _Ma wang tui_ text of the first two lines of it as meaning “too many carriages is the same as no carriage,” and I picked up on the idea of multiplicity as opposed to the singleness or wholeness spoken of in the first verses. The meaning of the lines about jade seems to be anybody’s guess.
+
+</aside>

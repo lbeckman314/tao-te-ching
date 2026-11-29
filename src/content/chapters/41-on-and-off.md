@@ -30,3 +30,9 @@ The Way is hidden
 in its namelessness.
 But only the Way
 begins, sustains, fulfills.
+
+<aside class="chapter-notes" aria-label="Notes on this chapter">
+
+I moved the line about perfect whiteness down to keep the three lines about power together, in parallel structure with the three lines about the Way. In the last line of the second verse (and in chapters 21 and 35) I translate _hsiang_ as “thought.” The word connotes “form, shape, image, idea” Waley explains it as the form which is formless, the Tao which can’t be tao’d.
+
+</aside>

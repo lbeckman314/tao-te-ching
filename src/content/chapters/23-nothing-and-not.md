@@ -25,3 +25,9 @@ and when you're lost you'll be at home.
 
 To give no trust
 is to get no trust.
+
+<aside class="chapter-notes" aria-label="Notes on this chapter">
+
+In the second verse the word _shih_, “loss,” gives trouble to all the translators. Waley calls it “the reverse of the power” and “inefficacy,” and Waley’s interpretations are never to be ignored. All the same, I decided to take it not as the opposite of the Way and the power, but as a kind of shadow-Way. Identify yourself with loss, failure, the obscure, the unpossessible, and you’ll be at home even there.
+
+</aside>

@@ -37,3 +37,11 @@ would be worthy to govern the commonwealth.
 > Lao Tzu does noe see political power as magic. He sees right rightful power as earned and wrongful power as usurped. He does not see power as virtue, but ads the result of virtue. The democracies are founded on that view.
 >
 > He sees sacrifice of self or others as a corruption of power, and power as available to anybody who follows the Way. This is a radically subservient attitude. No wonder anarchists and Taoists make good friends.
+
+<aside class="chapter-notes" aria-label="Notes on this chapter">
+
+_T’ien hsia_, “under heaven,” _i.e_. the Empire, or the world: here I render it as “the public good,” “the commonwealth,” and “the body politic.”
+
+J. P. Seaton comments: “When Lao Tzu mentions ‘the Empire’ or ‘all under heaven,’ he does so with the assumption that all his readers know that it is a commonwealth where only the ruler who rules by virtue of virtue alone is legitimate.”
+
+</aside>

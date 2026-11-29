@@ -28,3 +28,11 @@ I don't have wants, and the people themselves are uncut wood.
 > My "monstrous" is literally "new." New is strange, and strange is uncanny. New is bad. Lao Tzu is deeply and firmly against changing things, particularly in the name of progress. He would make an Iowa farmer look flighty. I don't think he is exactly an anti-intellectual, but he considers most uses of the intellect to be pernicious, and all plans for improving things to be disastrous. Yet he's not a pessimist. No pessimist would say that people are able to look after themselves, be just, and prosper on their own. No anarchist can be a pessimist.
 >
 > Uncut wood—here likened to the human soul—the uncut, uncarved, unshaped, unpolished, native, natural stuff is better than anything that can be made out of it. Anything done to it deforms and lessens it. Its potentiality is infinite. Its uses are trivial.
+
+<aside class="chapter-notes" aria-label="Notes on this chapter">
+
+The phrase “How do I know? By this,” has become a kind of tag by its third repetition; but as Waley points out, it still implies intuitive knowing, beyond reason—knowing the way.
+
+The words I translate “experts” literally mean “sharp weapons,” but the term implies “pundits, know-it-alls.” I was tempted to say “smart bombs,” which is too cute and topical, but which would certainly lead neatly to the next lines.
+
+</aside>

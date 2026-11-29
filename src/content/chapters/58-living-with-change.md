@@ -25,3 +25,9 @@ They are the light that does not shine.
 > In the first verse, the words "dull and confused" and "sharp and keen" are, as Waley points out, the words used in th chapter 20 to describe the Taoist and the non-Taoists.
 >
 > In the last verse most translators say the Taoist is square but doesn't cut, shines but doesn't dazzle. Waley says that this misses the point. The point is that Taoists gain their ends *without the use of means*. That is indeed a light that does not shine—an idea that must be pondered and brooded over. A small dark light.
+
+<aside class="chapter-notes" aria-label="Notes on this chapter">
+
+Waley points out that words in the last verse, with such meanings as “square, right, angular,” are typical Confucian virtues. Henricks remarks that all these words and operations refer to carpentry. The verse is about how to cut the uncut wood without cutting it.
+
+</aside>

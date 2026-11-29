@@ -35,3 +35,11 @@ in the fruit not the flower,
 letting the one go, keeping the other.
 
 > A vast, dense argument in a minimum of words, this poem lays out the Taoist values in steeply descending order: the Way and its power; goodness (humane feeling); righteousness (morality); and—a very distant last—obedience (law and order). The word I render as "opinion" can be read as "knowing too soon": the mind obeying orders, judging before the evidence is in, closed to fruitful perception and learning.
+
+<aside class="chapter-notes" aria-label="Notes on this chapter">
+
+The series here is of familiar Confucian principles: _jen, li, i_—“good, humane, human-hearted, altruistic”; “righteous, moral, ethical”; “laws, rites, rules, law and order.” But Lao Tzu reverses and subverts the Confucian priorities.
+
+_Chien shih_ in the fourth verse is “premature knowledge” in Carus and “foreknowledge” in Lau, Henricks, and Waley (who explains it as part of Confucian doctrine). Henricks interprets it as having “one’s mind made up before one enters a new situation about what is ‘right’ and ‘wrong’ and ‘proper’ and ‘acceptable’ and so on.” Prejudice, that is, or opinion. Buddhists and Taoists agree in having a very low opinion of opinion.
+
+</aside>

@@ -15,3 +15,9 @@ or a tumor to the body,
 hateful.
 The follower of the Way
 avoids it.
+
+<aside class="chapter-notes" aria-label="Notes on this chapter">
+
+My version of the first four lines of the second verse doesn’t follow any of the scholarly translations, and is quite unjustified, but at least, unlike them, it makes sense without horrible verbal contortions.
+
+</aside>

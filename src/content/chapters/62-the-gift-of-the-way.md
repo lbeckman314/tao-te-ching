@@ -25,3 +25,9 @@ Hide, it will shelter you.
 So it was honored under heaven.
 
 > I think the line of thought throughout the poem has do with true rewarbd as opposed to dishonorable gain, true giving as opposed to fake goods.
+
+<aside class="chapter-notes" aria-label="Notes on this chapter">
+
+The first and last verses hang together; the two middle verses are difficult and rather incoherent. Waley says the enigmatic second verse refers to sophists and sages who went about selling their “fine words” to the highest bidder, like our pop gurus and TV pundits.
+
+</aside>
