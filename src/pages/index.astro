@@ -28,7 +28,13 @@ const rendered = new Map(
 	),
 );
 const notesPage = await getEntry("pages", "notes");
-const NotesContent = notesPage && (await render(notesPage)).Content;
+const renderedNotes = notesPage && (await render(notesPage));
+const NotesContent = renderedNotes?.Content;
+// The note's sections for the contents. Heading text includes the "↗" that
+// rehype-autolink-headings appends; the generated "Footnotes" heading isn't a section.
+const noteSections = (renderedNotes?.headings ?? [])
+	.filter(({ depth, slug }) => depth === 2 && slug !== "footnote-label")
+	.map(({ slug, text }) => ({ slug, text: text.replace(/\s*↗$/, "") }));
 const structuredData = generateWebsiteSchema();
 ---
 <BaseLayout schema={structuredData}>
@@ -37,7 +43,7 @@ const structuredData = generateWebsiteSchema();
 	<ReadingProgress />
 
 	<HomeHero />
-	<ChapterContents books={books} />
+	<ChapterContents books={books} notes={NotesContent ? noteSections : undefined} />
 	{books.map(({ book, chapters }) => (
 		<section aria-label={`Book ${book}`}>
 			{chapters.map((chapter) => {

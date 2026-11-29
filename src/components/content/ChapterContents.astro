@@ -1,14 +1,18 @@
 ---
 // Table of contents merged with each book's progress: beside each book's title,
 // a bar shows how many of its chapters have been added, and a list links to each
-// chapter's place on the same page.
+// chapter's place on the same page. The notes after the chapters get their own list.
 import siteConfig from "@/site.config";
 import { type Book, type Chapter, getChapterAnchor } from "@/utils/content";
 import { Icon } from "astro-icon/components";
 
 type Props = {
   books: { book: Book; chapters: Chapter[] }[];
+  /** Sections of the notes page shown below the chapters, if any */
+  notes?: { slug: string; text: string }[];
 };
+
+const { notes } = Astro.props;
 
 // Book 1 is chapters 1-37, Book 2 the rest (see getChapterBook)
 const allTotal = siteConfig.totalChapters;
@@ -67,6 +71,20 @@ const books = Astro.props.books.map(({ book, chapters }) => {
       </ul>
     </div>
   ))}
+  {notes && (
+    <div class="contents-book">
+      <div class="contents-progress py-2">
+        <a href="#notes" class="font-code text-sm font-medium uppercase tracking-[0.15em] link-hover">Notes</a>
+      </div>
+      <ul class="gap-x-6 columns-2 sm:columns-3">
+        {notes.map(({ slug, text }) => (
+          <li class="break-inside-avoid">
+            <a href={`#${slug}`} class="block py-1 link-hover">{text}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
 </nav>
 
 <style>
