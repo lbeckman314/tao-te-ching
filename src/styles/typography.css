@@ -158,12 +158,12 @@
      ========================================= */
 
   .app-prose :where(blockquote) {
-    @apply not-italic border-primary border-s-2 ps-5 my-6;
+    @apply not-italic font-normal border-primary border-s-2 ps-5 my-6;
     quotes: none;
   }
   
   .app-prose :where(blockquote) p {
-    @apply text-base leading-relaxed text-muted-foreground;
+    @apply text-sm leading-relaxed text-muted-foreground;
   }
 
   /* Attribution / cite inside blockquote */
